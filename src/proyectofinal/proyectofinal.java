@@ -54,6 +54,7 @@ public class proyectofinal extends JFrame {
 
 	
 	
+	
 	/**
 	 * Create the frame.
 	 */
